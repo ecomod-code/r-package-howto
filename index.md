@@ -19,4 +19,4 @@ Linux is the primary platform. Where Windows differs, the text says so.
 
 ## Status
 
-Parts 1 to 3 and the CMake build in part 5 were tested on R 4.6.1 with usethis 3.2.2, Rcpp 1.1.2, roxygen2 8.1.1, testthat 3.3.2, RInside 0.2.19 and cpp11 0.5.5 by building throwaway packages from start to finish. If something does not work as described, please [open an issue](https://github.com/ecomod-code/r-package-howto/issues).
+Parts 1 to 3 and the CMake build in part 5 were tested on R 4.6.1 with usethis 3.2.2, Rcpp 1.1.2, roxygen2 8.1.1, testthat 3.3.2, RInside 0.2.19 and cpp11 0.5.5. If something does not work as described, please [open an issue](https://github.com/ecomod-code/r-package-howto/issues).
