@@ -15,7 +15,7 @@ usethis::use_rcpp("rolling-mean")
 `use_rcpp()` prepares the package for compiled code:
 
 - It creates the folder `src/` with a first source file, `src/rolling-mean.cpp`. Current usethis versions require a name; without it you get `` `name` is absent but must be specified ``.
-- It adds Rcpp to two fields in `DESCRIPTION`: `LinkingTo`, so the compiler finds the Rcpp headers, and `Imports`, so Rcpp is loaded together with your package.
+- It adds Rcpp to two fields in `DESCRIPTION`: `LinkingTo`, so the compiler finds the Rcpp headers, and `Imports`, so Rcpp is loaded together with your package.  
 - It creates `src/.gitignore`, which keeps compiled files (`*.o`, `*.so`, `*.dll`) out of git.
 - It adds two roxygen tags to `R/mypkg-package.R` from part 1. `@useDynLib mypkg, .registration = TRUE` tells R to load your compiled code when the package is loaded. `@importFrom Rcpp sourceCpp` makes sure Rcpp itself is loaded first.
 
