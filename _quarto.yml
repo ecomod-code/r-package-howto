@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "R Package How-To"
+  site-url: https://ecomod-code.github.io/r-package-howto/
+  repo-url: https://github.com/ecomod-code/r-package-howto
+  repo-actions: [edit, issue]
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - index.md
+      - part1-package-setup.md
+      - part2-rcpp-setup.md
+      - part2b-cpp11-setup.md
+      - part3-tests-and-docs.md
+      - part4-github-ci-website.md
+      - part5-qtcreator-cmake.md
+  page-navigation: true
+  page-footer:
+    center: "[Ecosystem Modelling group](https://www.uni-goettingen.de/ecomod), University of Göttingen · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-copy: true
